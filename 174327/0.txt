@@ -1,0 +1,6 @@
+ListaCompra
+Pan
+Huevo
+Trigo
+Tomate, lechuga.
+
